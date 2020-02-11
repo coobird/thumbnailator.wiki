@@ -70,7 +70,7 @@ This release addresses an issue where the Exif orientation metadata was not bein
 
 This release fixes a bug which causes `OutOfMemoryError`s when running Thumbnailator on the latest versions of Java 6 and 7 -- Java 6 Update 45 and Java 7 Update 21. (Issue 42) 
 
-Many thanks goes out to Vladimir Shomin, Will Tran <will.tran@xtremelabs.com> and others for providing valuable information in tackling this problem.
+Many thanks goes out to Vladimir Shomin, Will Tran and others for providing valuable information in tackling this problem.
 
 
 ## Thumbnailator 0.4.3 (January 2, 2013) ##
