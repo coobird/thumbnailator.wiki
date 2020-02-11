@@ -1,3 +1,21 @@
+## Thumbnailator 0.4.9 (February 11, 2020) ##
+
+### Bug fixes ###
+
+This release addresses the following issues:
+
+* [Issue 107](https://github.com/coobird/thumbnailator/issues/107) -
+  Fixed problem with Java2D rendering hints not being applied to progressive bilinear resizing, when image could be resized in one step.
+
+* [Issue 118](https://github.com/coobird/thumbnailator/issues/118) -
+  Fixed incorrect IFD Type for `SRATIONAL` in the Exif reader. 
+
+* Fixed bug where unused output files were being created.
+
+  Files which were going to be rejected at the output step (due to being a file format that isn't supported) were being created before the output step.
+  This left behind files which should have not been created.
+
+
 ## Thumbnailator 0.4.8 (December 1, 2014) ##
 
 This release is a very minor update which includes a workaround to attempt to reduce the likeliness of `OutOfMemoryError`s from occurring. (Refer to the "`OutOfMemoryError` Workaround" section for details.)
