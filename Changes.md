@@ -1,3 +1,13 @@
+## Thumbnailator 0.4.11 (February 24, 2020) ##
+
+### Bug fixes ###
+
+This release addresses the following issues:
+
+* [Issue 149](https://github.com/coobird/thumbnailator/issues/149) -
+  Fixed a resource leak (an unclosed `FileInputStream`) when opening source files.
+
+
 ## Thumbnailator 0.4.10 (February 23, 2020) ##
 
 ### Bug fixes ###
