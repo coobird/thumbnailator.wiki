@@ -1,3 +1,15 @@
+## Thumbnailator 0.4.12 (August 16, 2020) ##
+
+### Bug fixes ###
+
+This release addresses the following issues:
+
+* [Issue 143](https://github.com/coobird/thumbnailator/issues/143) -
+  Fixed a resource leak (an unclosed `InputStream`) when an exception occurs while opening source files and streams.
+
+Also, unit tests were updated to work properly in OpenJDK.
+
+
 ## Thumbnailator 0.4.11 (February 24, 2020) ##
 
 ### Bug fixes ###
