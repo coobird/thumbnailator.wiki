@@ -7,8 +7,11 @@ This release addresses the following issues:
 * [Issue 143](https://github.com/coobird/thumbnailator/issues/143) -
   Fixed a resource leak (an unclosed `InputStream`) when an exception occurs while opening source files and streams.
 
-Also, unit tests were updated to work properly in OpenJDK.
+### Other changes ###
 
+* Updated unit tests to work properly under OpenJDK.
+* Removed generated Javadocs from the source tree.
+* Reformatted code to use Unix-style line ending (line feed only), and changed brace style.
 
 ## Thumbnailator 0.4.11 (February 24, 2020) ##
 
