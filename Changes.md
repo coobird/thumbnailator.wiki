@@ -1,3 +1,23 @@
+## Thumbnailator 0.4.13 (October 17, 2020) ##
+
+### Bug fixes ###
+
+This release addresses the following issues:
+
+* [Issue 157](https://github.com/coobird/thumbnailator/issues/157) -
+  Fixed a bug that caused unexpected `BufferedImage` image types.
+  A few image filters (e.g. used through the `.rotate` and Exif-based rotations) were corrected.
+  
+  This fix may introduce unexpected behavior changes in existing code.
+  While regression tests did not detect any issues, some caution is advised when switching to this version.
+  
+  The original issue was caused by certain image filters changing the `BufferedImage` image type to `BufferedImage.TYPE_INT_ARGB`.
+  If an issue is encountered, using [`.imageType(BufferedImage.TYPE_INT_ARGB)`](https://coobird.github.io/thumbnailator/javadoc/0.4.13/net/coobird/thumbnailator/Thumbnails.Builder.html#imageType(int)) may restore the behavior prior to this version.
+
+* [Issue 161](https://github.com/coobird/thumbnailator/issues/161) -
+  Fixed a division-by-zero bug when engaging memory conservation mode with `thumbnailator.conserveMemoryWorkaround`. 
+
+
 ## Thumbnailator 0.4.12 (August 16, 2020) ##
 
 ### Bug fixes ###
@@ -12,6 +32,7 @@ This release addresses the following issues:
 * Updated unit tests to work properly under OpenJDK.
 * Removed generated Javadocs from the source tree.
 * Reformatted code to use Unix-style line ending (line feed only), and changed brace style.
+
 
 ## Thumbnailator 0.4.11 (February 24, 2020) ##
 
