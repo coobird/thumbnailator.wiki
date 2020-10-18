@@ -19,9 +19,10 @@ If a specific version of Thumbnailator is required, replace `[0.4, 0.5)` with a 
 
 ## Snapshot releases
 
-Snapshot releases can be obtained from the Sonatype's OSSRH by adding the repository shown below.
+[Snapshot](https://maven.apache.org/guides/getting-started/index.html#What_is_a_SNAPSHOT_version) artifacts can be obtained from the Sonatype's OSSRH by adding the repository shown below.
 
-Note that snapshot releases are not necessarily stable nor free of known bugs.
+Note that snapshot releases are not necessarily stable nor free of known bugs, and may not be always available.
+**SNAPSHOT versions will be removed once the corresponding release version is available.**
 
 ```xml
 <repositories>
