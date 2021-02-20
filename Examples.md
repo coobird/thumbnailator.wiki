@@ -109,7 +109,7 @@ BufferedImage thumbnail = Thumbnails.of(originalImage)
 
 As shown, a watermark can be added to an thumbnail by calling the `watermark` method.
 
-The positioning can be selected from the [`Positions`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/geometry/Positions.html) enum. 
+The positioning can be selected from the [`Positions`](https://coobird.github.io/thumbnailator/javadoc/0.4.13/net/coobird/thumbnailator/geometry/Positions.html) enum. 
 
 The opaqueness (or conversely, transparency) of the thumbnail can be adjusted by changing the last argument, where `0.0f` being the thumbnail is completely transparent, and `1.0f` being the watermark is completely opaque.
 
