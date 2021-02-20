@@ -13,6 +13,4 @@ JAR files for Thumbnailator 0.4.1 and newer can be downloaded from the [Maven Ce
 
 Since [Google Project Hosting discontinued uploading new artifacts for download in January 2014](http://google-opensource.blogspot.jp/2013/05/a-change-to-google-code-download-service.html), the Thumbnailator project is no longer able to keep up-to-date versions of Thumbnailator available on Google Project Hosting.
 
-Previous versions of Thumbnailator (0.2.0 through 0.4.7) are available in the following page:
-
-[Previous Downloads from Google Code](https://code.google.com/p/thumbnailator/downloads/list)
+Previous versions of Thumbnailator (0.2.0 through 0.4.0) are no longer available. 
