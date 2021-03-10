@@ -1,3 +1,28 @@
+## Thumbnailator 0.4.14 (March 11, 2021) ##
+
+### New feature ###
+
+* [Issue 162](https://github.com/coobird/thumbnailator/issues/162)  -
+  Added ability to configure insets of the watermark.
+  This is convenient when offsetting the watermark from the corner of the thumbnail.
+  
+  Insets can be specified through the [`.watermark(Position, BufferedImage, float, int)`](https://coobird.github.io/thumbnailator/javadoc/0.4.14/net/coobird/thumbnailator/Thumbnails.Builder.html#watermark(net.coobird.thumbnailator.geometry.Position,%20java.awt.image.BufferedImage,%20float,%20int)) method:
+  
+  ```
+  // Position watermark so that the bottom-right corner is five pixels away
+  // from the bottom-right corner of the thumbnail.
+  Thumbnails.of("path/to/image")
+      .size(100, 100)
+      .watermark(watermarkImage, Positions.BOTTOM_RIGHT, 0.5f, 5)
+      .toFile("path/to/thumbnail");
+  ```
+
+### Bug fix ###
+
+* Fixed a potential resource leak (unclosed output stream) when an I/O error occurs while writing a thumbnail to a file.
+  Issue was in the `FileImageSink` class, pointed out in [this comment](https://github.com/coobird/thumbnailator/commit/0aac25ded262711daeccb0d02110cb43c69a1899#r45575896).
+
+
 ## Thumbnailator 0.4.13 (October 17, 2020) ##
 
 ### Bug fixes ###
