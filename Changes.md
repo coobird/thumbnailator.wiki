@@ -13,7 +13,7 @@
   // from the bottom-right corner of the thumbnail.
   Thumbnails.of("path/to/image")
       .size(100, 100)
-      .watermark(watermarkImage, Positions.BOTTOM_RIGHT, 0.5f, 5)
+      .watermark(Positions.BOTTOM_RIGHT, watermarkImage, 0.5f, 5)
       .toFile("path/to/thumbnail");
   ```
 
