@@ -9,4 +9,5 @@ Tests have been verified to pass on the following JDKs under Linux:
 * Oracle JDK 7
 * Oracle JDK 8
 * AdoptOpenJDK 8
+* AdoptOpenJDK 9
 * AdoptOpenJDK 11
