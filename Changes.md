@@ -1,3 +1,17 @@
+## Thumbnailator 0.4.15 (December 5, 2021) ##
+
+### Bug fix ###
+
+This release address the following issues:
+
+* [Issue 156](https://github.com/coobird/thumbnailator/issues/156) -
+  Fixed issue with PNG file sizes being larger in Java 9 or later.
+  Java 9 has changed the behavior the default PNG image writer to use a lower compression level.
+  A workaround has been added to keep the same compression level as Java 8 and prior.
+
+* [Issue 175](https://github.com/coobird/thumbnailator/issues/175) -
+  Fixed issue with Javadocs failing to build in Java 8 or later.
+
 ## Thumbnailator 0.4.14 (March 11, 2021) ##
 
 ### New feature ###
