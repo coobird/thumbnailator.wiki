@@ -1,3 +1,15 @@
+## Thumbnailator 0.4.16 (January 2, 2022) ##
+
+### Workaround ###
+
+This release address the following issues:
+
+* [Issue 108](https://github.com/coobird/thumbnailator/issues/108) -
+  Added workaround to properly orient thumbnails for JPEGs where Exif is the first non-SOI marker segment when using the default JPEG reader.
+  The default JPEG reader included in Java cannot retrieve Exif from JPEGs where APP1 marker segment (like Exif) comes before the APP0 marker segment.
+
+  This workaround can be disabled by setting the system property `thumbnailator.disableExifWorkaround` to `true`.
+
 ## Thumbnailator 0.4.15 (December 5, 2021) ##
 
 ### Bug fix ###
