@@ -55,7 +55,7 @@ of 200 x 200 (maintaining the aspect ratio of the original image) and writes the
 specified `OutputStream` as a PNG image. 
 
 
-## Creating fixed-size thumbnails ##
+## Creating thumbnails by specifying the size ##
 
 ```
 BufferedImage originalImage = ImageIO.read(new File("original.png"));
@@ -65,7 +65,41 @@ BufferedImage thumbnail = Thumbnails.of(originalImage)
         .asBufferedImage();
 ```
 
-The above code takes an image in `originalImage` and creates a 200 pixel by 200 pixel thumbnail using and stores the result in `thumbnail`.
+The above code takes an image in `originalImage` and creates a thumbnail to fit in 200 pixel by 200 pixel dimensions and stores the result in `thumbnail`.
+
+**NOTE:**
+Using this approach, the thumbnail will not necessarily be 200 pixel by 200 pixel dimensions.
+If the source image is not the same aspect ratio as the thumbnail, the thumbnail will be smaller than 200 pixel by 200 pixel.
+For example, if the source image is 300 x 400, the resulting thumbnail will be 150 x 200.
+
+## Forcing thumbnails to be exactly the specified size ##
+
+```
+BufferedImage originalImage = ImageIO.read(new File("original.png"));
+
+BufferedImage thumbnail = Thumbnails.of(originalImage)
+        .size(200, 200)
+        .keepAspectRatio(false)
+        .asBufferedImage();
+```
+
+or 
+
+```
+BufferedImage originalImage = ImageIO.read(new File("original.png"));
+
+BufferedImage thumbnail = Thumbnails.of(originalImage)
+        .forceSize(200, 200)
+        .asBufferedImage();
+```
+
+The two examples takes an image in `originalImage` and creates a 200 pixel by 200 pixel thumbnail using and stores the result in `thumbnail`.
+
+**NOTE:**
+The example in the [previous section](#creating-thumbnails-by-specifying-the-size) will not necessarily create a thumbnail with the specified size.
+To ensure that the thumbnail will be the specified dimension, use `.keepAspectRatio(false)` or `forceSize` as shown in this section.
+While these options will always produce thumbnails with the specified size, the aspect ratio is not preserved.
+This means that the thumbnail could end up looking squashed or stretched.
 
 
 ## Scaling an image by a given factor ##
