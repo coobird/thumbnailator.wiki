@@ -1,3 +1,14 @@
+## Thumbnailator 0.4.17 (February 11, 2022) ##
+
+### Bug fix ###
+
+This release fixes a performance issue introduced in 0.4.16.
+Unnecessary calls to `Arrays.toString` in debug logging calls were removed.
+
+The performance impact from the problem in 0.4.16 was negligible (less than 0.5%) in simulated workloads. 
+Therefore, the impact of this fix is reducing unnecessary object allocation.
+
+
 ## Thumbnailator 0.4.16 (January 2, 2022) ##
 
 ### Workaround ###
