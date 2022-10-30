@@ -13,7 +13,7 @@ Therefore, the impact of this fix is reducing unnecessary object allocation.
 
 ### Workaround ###
 
-This release address the following issues:
+This release addresses the following issue:
 
 * [Issue 108](https://github.com/coobird/thumbnailator/issues/108) -
   Added workaround to properly orient thumbnails for JPEGs where Exif is the first non-SOI marker segment when using the default JPEG reader.
@@ -25,7 +25,7 @@ This release address the following issues:
 
 ### Bug fix ###
 
-This release address the following issues:
+This release addresses the following issues:
 
 * [Issue 156](https://github.com/coobird/thumbnailator/issues/156) -
   Fixed issue with PNG file sizes being larger in Java 9 or later.
