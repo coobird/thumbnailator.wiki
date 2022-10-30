@@ -1,3 +1,13 @@
+## Thumbnailator 0.4.18 (October 23, 2022) ##
+
+### Bug fix ###
+
+This release addresses the following issue:
+
+* [Issue 91](https://github.com/coobird/thumbnailator/issues/91) -
+  Fixed issue where JPEG images with certain Exif orientations would have incorrect dimensions.
+
+
 ## Thumbnailator 0.4.17 (February 11, 2022) ##
 
 ### Bug fix ###
