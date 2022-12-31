@@ -1,3 +1,14 @@
+## Thumbnailator 0.4.19 (December 31, 2022) ##
+
+### Improvement ###
+
+This release addresses the following issue:
+
+* [Issue 202](https://github.com/coobird/thumbnailator/issues/202) -
+  Defined an automatic module name in the manifest.
+  This allows Thumbnailator to have a module name that doesn't rely on the JAR file name under the Java Platform Module System.
+
+
 ## Thumbnailator 0.4.18 (October 23, 2022) ##
 
 ### Bug fix ###
