@@ -1,3 +1,13 @@
+## Thumbnailator 0.4.20 (June 28, 2023) ##
+
+### Bug fix ###
+
+This release addresses the following issue:
+
+* [Issue 207](https://github.com/coobird/thumbnailator/issues/207) -
+  Fixed issue with incorrect source region being selected for JPEG images with certain Exif orientation.
+
+
 ## Thumbnailator 0.4.19 (December 31, 2022) ##
 
 ### Improvement ###
