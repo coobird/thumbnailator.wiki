@@ -129,7 +129,7 @@ BufferedImage thumbnail = Thumbnails.of(originalImage)
 The above code takes the original image and creates a thumbnail which is rotated clockwise by 90 degrees.
 
 
-## Create a thumbnail with a specific size, maintaining the aspect ratio by cropping
+## Create a thumbnail with a specific size while maintaining the aspect ratio (cropping)
 
 ```java
 Thumbnails.of("path/to/image")
