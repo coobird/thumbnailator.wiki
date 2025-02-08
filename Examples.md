@@ -129,6 +129,26 @@ BufferedImage thumbnail = Thumbnails.of(originalImage)
 The above code takes the original image and creates a thumbnail which is rotated clockwise by 90 degrees.
 
 
+## Create a thumbnail with a specific size, maintaining the aspect ratio by cropping
+
+```java
+Thumbnails.of("path/to/image")
+        .crop(Positions.CENTER)
+        .size(100, 100)
+        .toFile("path/to/thumbnail");
+```
+
+The above code makes a thumbnail that maintains the aspect ratio of the original image.
+Part of the image that goes outside the bounds specified in the `size` method is cropped.
+
+For example, resizing the image from 240x200 to 100x100 using the above code results in the following:
+
+![](https://raw.githubusercontent.com/wiki/coobird/thumbnailator/img/features/crop.png)
+
+Where the image is cropped is determined by the `Position` parameter given to the `crop` method.
+For details, refer to the documentation of the [`crop(Position)`](https://coobird.github.io/thumbnailator/javadoc/0.4.20/net/coobird/thumbnailator/Thumbnails.Builder.html#crop%28net.coobird.thumbnailator.geometry.Position%29) method.
+
+
 ## Creating a thumbnail with a watermark ##
 
 ```
