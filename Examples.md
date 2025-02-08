@@ -2,7 +2,7 @@
 
 ## Create a thumbnail from an image file ##
 
-```
+```java
 Thumbnails.of(new File("original.jpg"))
         .size(160, 160)
         .toFile(new File("thumbnail.jpg"));
@@ -13,7 +13,7 @@ In this example, the image from `original.jpg` is resized, and then saved to `th
 Alternatively, _Thumbnailator_ will accept file names as a `String`. Using `File` objects to 
 specify image files is not required:
 
-```
+```java
 Thumbnails.of("original.jpg")
         .size(160, 160)
         .toFile("thumbnail.jpg");
@@ -25,7 +25,7 @@ used from scripting languages.
 
 ## Create a thumbnail with rotation and a watermark ##
 
-```
+```java
 Thumbnails.of(new File("original.jpg"))
         .size(160, 160)
         .rotate(90)
@@ -41,7 +41,7 @@ then is saved to `image-with-watermark.jpg` with 80% compression quality setting
 
 ## Create a thumbnail and write to an `OutputStream` ##
 
-```
+```java
 OutputStream os = ...;
 		
 Thumbnails.of("large-picture.jpg")
@@ -57,7 +57,7 @@ specified `OutputStream` as a PNG image.
 
 ## Creating thumbnails by specifying the size ##
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.png"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
@@ -74,7 +74,7 @@ For example, if the source image is 300 x 400, the resulting thumbnail will be 1
 
 ## Forcing thumbnails to be exactly the specified size ##
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.png"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
@@ -85,7 +85,7 @@ BufferedImage thumbnail = Thumbnails.of(originalImage)
 
 or 
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.png"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
@@ -104,7 +104,7 @@ This means that the thumbnail could end up looking squashed or stretched.
 
 ## Scaling an image by a given factor ##
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.png"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
@@ -117,7 +117,7 @@ The above code takes the image in `originalImage` and creates a thumbnail that i
 
 ## Rotating an image when creating a thumbnail ##
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.jpg"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
@@ -151,7 +151,7 @@ For details, refer to the documentation of the [`crop(Position)`](https://coobir
 
 ## Creating a thumbnail with a watermark ##
 
-```
+```java
 BufferedImage originalImage = ImageIO.read(new File("original.jpg"));
 BufferedImage watermarkImage = ImageIO.read(new File("watermark.png"));
 
@@ -170,7 +170,7 @@ The opaqueness (or conversely, transparency) of the thumbnail can be adjusted by
 
 ## Writing thumbnails to a specific directory ##
 
-```
+```java
 File destinationDir = new File("path/to/output");
 
 Thumbnails.of("apple.jpg", "banana.jpg", "cherry.jpg")
@@ -188,7 +188,7 @@ Therefore, the thumbnails will be written as files in:
 
 It's also possible to preserve the original filename while writing to a specified directory:
 
-```
+```java
 File destinationDir = new File("path/to/output");
 
 Thumbnails.of("apple.jpg", "banana.jpg", "cherry.jpg")
