@@ -19,6 +19,20 @@ As Thumbnailator uses the Image I/O API, by using additional Image I/O plug-ins,
 
 For example, the [TwelveMonkeys ImageIO](https://github.com/haraldk/TwelveMonkeys) library provides additional support for many image formats which are not by default in the Java runtime.
 
+
+## Why am I getting "No suitable ImageReader found for ..." / "No suitable ImageWriter found for ..." errors?
+
+This error means that Thumbnailator is unable to retrieve an appropriate image read/writer from the [Java Image I/O API][imageoio-api-doc].
+
+The image reading and writing functionality of Thumbnailator is dependent on the capability of the Java Image I/O API.
+To read/write image formats, an suitable Image I/O plugin for that format is required.
+
+For example, Java does not come bundled with a suitable plugin for WebP graphics, so Thumbnailator cannot handle them.
+To enable Thumbnailator to read/write WebP graphics, a suitable WebP plugin is required.
+
+For more information, refer to [Which image formats are supported by Thumbnailator?](#which-image-formats-are-supported-by-thumbnailator) 
+
+
 ## Why am I getting `OutOfMemoryError`s and what can I do about it?
 
 Thumbnailator needs to load the original image in order to resize the image.
@@ -36,4 +50,4 @@ This workaround can be enabled by adding the `-Dthumbnailator.conserveMemoryWork
 However, it can cause quality reduction in the final thumbnail.
 More information about this workaround can be [[found here|Changes#outofmemoryerror-workaround]].
 
-[imageio-api-doc]: https://docs.oracle.com/javase/7/docs/technotes/guides/imageio/
+[imageoio-api-doc]: https://docs.oracle.com/javase/7/docs/technotes/guides/imageio/
