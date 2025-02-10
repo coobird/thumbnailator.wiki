@@ -2,7 +2,7 @@
 
 ## Which image formats are supported by Thumbnailator?
 
-The image reading and writing functionality of Thumbnailator is dependent on the capability of the [Java Image I/O API](http://docs.oracle.com/javase/7/docs/technotes/guides/imageio/) which the library uses.
+The image reading and writing functionality of Thumbnailator is dependent on the capability of the [Java Image I/O API][imageoio-api-doc] which the library uses.
 
 By default, Java 6 and beyond support reading and writing of JPEG, PNG, GIF, BMP and WBMP formats; Java 5 did not support writing GIF files.
 
@@ -35,3 +35,5 @@ There is a temporary workaround (not guaranteed to always work) to reduce the ne
 This workaround can be enabled by adding the `-Dthumbnailator.conserveMemoryWorkaround=true` JVM option.
 However, it can cause quality reduction in the final thumbnail.
 More information about this workaround can be [[found here|Changes#outofmemoryerror-workaround]].
+
+[imageio-api-doc]: https://docs.oracle.com/javase/7/docs/technotes/guides/imageio/
