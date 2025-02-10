@@ -1,6 +1,6 @@
-# Frequently Asked Questions #
+# Frequently Asked Questions
 
-## Which image formats are supported by Thumbnailator? ##
+## Which image formats are supported by Thumbnailator?
 
 The image reading and writing functionality of Thumbnailator is dependent on the capability of the [Java Image I/O API](http://docs.oracle.com/javase/7/docs/technotes/guides/imageio/) which the library uses.
 
