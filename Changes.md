@@ -1,3 +1,13 @@
+## Thumbnailator 0.4.21 (October 1, 2025) ##
+
+### Bug fix ###
+
+This release addresses the following issue:
+
+* [Issue 225](https://github.com/coobird/thumbnailator/issues/225) -
+  Fixed issue with incorrect output dimensions and reduce memory usage for certain cases.
+
+
 ## Thumbnailator 0.4.20 (June 28, 2023) ##
 
 ### Bug fix ###
